@@ -14,4 +14,4 @@ python / bash / linux internals
 
 ### notes
 
-somewhere between a ctf box and a bad poker beat
+between a ctf box and a bad poker beat
