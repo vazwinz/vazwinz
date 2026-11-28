@@ -4,7 +4,7 @@ humble hacker
 
 ### security research
 
-- **a vpn client from a big infosec training platform** → unauth local ipc to root
+- **a vpn client from a well known infosec platform** → unauth local ipc to root
   responsibly disclosed, name and write-up drop after the coordination window
 - more cooking
 
