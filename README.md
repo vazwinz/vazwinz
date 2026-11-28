@@ -1,8 +1,6 @@
 ### whoami
 
-local privesc, ipc internals, and the parts of a system that trust too easily
-
-i read daemons for fun and ask them to run things they shouldn't
+humble hacker
 
 ### security research
 
@@ -17,5 +15,3 @@ python / bash / linux internals
 ### notes
 
 somewhere between a ctf box and a bad poker beat
-
-not around much, but when i am it's usually because something broke in a fun way
