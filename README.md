@@ -12,7 +12,7 @@ i read daemons for fun and ask them to run things they shouldn't
 
 ### tools of the trade
 
-python / c / bash / gdb / strace / one 0666 socket that made my week
+python / bash / linux internals
 
 ### notes
 
